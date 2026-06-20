@@ -1,0 +1,17 @@
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+
+.vs/
+.vscode/
+.idea/
+
+*.sln
+*.suo
+*.user
+*.opensdf
+*.opendb
+
+*.log
+*.tmp
